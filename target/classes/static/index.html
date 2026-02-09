@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Airline Reservation Portal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Airline Reservation Portal</h1>
+
+        <!-- Section: Flights -->
+        <div class="section">
+            <h2>Flights</h2>
+            <div id="flight-list" class="card-grid">
+                <!-- Flights will be populated here -->
+            </div>
+            <h3>Add New Flight</h3>
+            <form id="flight-form">
+                <input type="text" id="flightNumber" placeholder="Flight Number" required>
+                <input type="text" id="origin" placeholder="Origin" required>
+                <input type="text" id="destination" placeholder="Destination" required>
+                <input type="number" id="price" placeholder="Price" step="0.01" required>
+                <button type="submit">Add Flight</button>
+            </form>
+        </div>
+
+        <!-- Section: Passengers -->
+        <div class="section">
+            <h2>Passengers</h2>
+            <div id="passenger-list" class="list-group">
+                <!-- Passengers will be populated here -->
+            </div>
+            <h3>Add New Passenger</h3>
+            <form id="passenger-form">
+                <input type="text" id="firstName" placeholder="First Name" required>
+                <input type="text" id="lastName" placeholder="Last Name" required>
+                <input type="email" id="email" placeholder="Email" required>
+                <button type="submit">Add Passenger</button>
+            </form>
+        </div>
+
+        <!-- Section: Bookings -->
+        <div class="section">
+            <h2>Book a Flight</h2>
+            <form id="booking-form">
+                <select id="booking-flight-select" required>
+                    <option value="" disabled selected>Select Flight</option>
+                </select>
+                <select id="booking-passenger-select" required>
+                    <option value="" disabled selected>Select Passenger</option>
+                </select>
+                <button type="submit">Book Now</button>
+            </form>
+            <div id="booking-message"></div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
